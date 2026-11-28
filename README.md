@@ -1,1 +1,1 @@
-# sat-transition-nlp-solver
+# SAT Transition NLP Solver
