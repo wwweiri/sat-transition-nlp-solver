@@ -1,0 +1,167 @@
+[
+    {
+        "context": "The weather was terrible. ___, we decided to stay home.",
+        "options": [
+            "However",
+            "Therefore",
+            "For example",
+            "Additionally"
+        ],
+        "label": 0,
+        "transition_type": "Contrast"
+    },
+    {
+        "context": "She studied very hard for the exam. ___, she got an A.",
+        "options": [
+            "Therefore",
+            "However",
+            "Additionally",
+            "For example"
+        ],
+        "label": 0,
+        "transition_type": "Cause/Effect"
+    },
+    {
+        "context": "He loves playing football. ___, he enjoys swimming.",
+        "options": [
+            "Additionally",
+            "For example",
+            "However",
+            "Therefore"
+        ],
+        "label": 0,
+        "transition_type": "Addition"
+    },
+    {
+        "context": "I didn't have any money. ___, I couldn't buy the ticket.",
+        "options": [
+            "For example",
+            "Therefore",
+            "However",
+            "Additionally"
+        ],
+        "label": 1,
+        "transition_type": "Cause/Effect"
+    },
+    {
+        "context": "It was raining heavily. ___, we went for a walk.",
+        "options": [
+            "Therefore",
+            "However",
+            "Additionally",
+            "For example"
+        ],
+        "label": 1,
+        "transition_type": "Contrast"
+    },
+    {
+        "context": "Many fruits are rich in vitamin C. ___, oranges and kiwis are great sources.",
+        "options": [
+            "However",
+            "Therefore",
+            "For example",
+            "Meanwhile"
+        ],
+        "label": 2,
+        "transition_type": "Example"
+    },
+    {
+        "context": "The restaurant was quite expensive. ___, the food was delicious.",
+        "options": [
+            "Consequently",
+            "Furthermore",
+            "For instance",
+            "Nevertheless"
+        ],
+        "label": 3,
+        "transition_type": "Contrast"
+    },
+    {
+        "context": "He forgot to set his alarm clock. ___, he overslept and missed the train.",
+        "options": [
+            "In addition",
+            "On the other hand",
+            "As a result",
+            "For example"
+        ],
+        "label": 2,
+        "transition_type": "Cause/Effect"
+    },
+    {
+        "context": "The new smartphone has a faster processor. ___, it features a much better camera.",
+        "options": [
+            "However",
+            "Therefore",
+            "Otherwise",
+            "Furthermore"
+        ],
+        "label": 3,
+        "transition_type": "Addition"
+    },
+    {
+        "context": "First, preheat the oven to 180 degrees. ___, mix the flour and sugar in a bowl.",
+        "options": [
+            "Next",
+            "However",
+            "Therefore",
+            "For example"
+        ],
+        "label": 0,
+        "transition_type": "Sequence"
+    },
+    {
+        "context": "Summer in the city is hot and humid. ___, winter can be freezing cold.",
+        "options": [
+            "Moreover",
+            "Consequently",
+            "In contrast",
+            "Additionally"
+        ],
+        "label": 2,
+        "transition_type": "Contrast"
+    },
+    {
+        "context": "The company increased its marketing budget. ___, sales grew by 30 percent.",
+        "options": [
+            "Nevertheless",
+            "For instance",
+            "Meanwhile",
+            "Consequently"
+        ],
+        "label": 3,
+        "transition_type": "Cause/Effect"
+    },
+    {
+        "context": "You should eat more leafy green vegetables. ___, spinach and kale are very healthy.",
+        "options": [
+            "However",
+            "For instance",
+            "Therefore",
+            "Finally"
+        ],
+        "label": 1,
+        "transition_type": "Example"
+    },
+    {
+        "context": "We discussed the budget, timeline, and risks. ___, we are ready to start the project.",
+        "options": [
+            "For example",
+            "Meanwhile",
+            "In conclusion",
+            "However"
+        ],
+        "label": 2,
+        "transition_type": "Summary"
+    },
+    {
+        "context": "She speaks three languages fluently. ___, she knows how to write computer code.",
+        "options": [
+            "Therefore",
+            "On the contrary",
+            "As a result",
+            "Moreover"
+        ],
+        "label": 3,
+        "transition_type": "Addition"
+    }
+]
